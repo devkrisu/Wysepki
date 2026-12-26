@@ -1,0 +1,7 @@
+/target
+*.exe
+
+# Lokalne dane programu
+uzycie.txt
+zasobnik.txt
+blad.txt
